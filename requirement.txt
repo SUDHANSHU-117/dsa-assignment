@@ -1,0 +1,11 @@
+# requirements.txt
+# This project is a single-file HTML + JavaScript website
+# No Python dependencies required to run the website
+
+# Optional: If you want to run a local server using Python
+http-server==0.12.3
+live-server==1.2.0
+
+# For development (optional)
+black==24.8.0
+flake8==7.1.1
